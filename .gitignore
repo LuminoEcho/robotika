@@ -1,0 +1,26 @@
+# Kredensial, jangan di-commit
+secrets.h
+
+# Rekaman demo lebih dari 100 MB, tidak ikut ke GitHub
+*.mp4
+
+# Berkas sementara Word / Office
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arduino
+build/
+*.elf
+*.map

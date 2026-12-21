@@ -1,0 +1,10 @@
+# Laptop runtime + smoke test
+opencv-python
+mediapipe>=1.4.0
+onnxruntime
+pyserial
+numpy
+
+# Only needed to export the smoke model or train locally (Colab has all of these)
+torch
+torchvision

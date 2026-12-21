@@ -1,0 +1,76 @@
+{
+  "n": 202,
+  "macro_f1_5cls": 0.9269,
+  "per_class_recall": {
+    "stop": 0.8333,
+    "forward": 0.95,
+    "left": 1.0,
+    "right": 0.775,
+    "back": 0.9
+  },
+  "per_hand_macro_f1": {
+    "L": 0.9157,
+    "R": 0.9347
+  },
+  "other_false_drive_per_frame": 0.0,
+  "hflip_disagreement": 0.0396,
+  "confusion": [
+    [
+      35,
+      0,
+      0,
+      0,
+      0,
+      7
+    ],
+    [
+      0,
+      38,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      40,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      31,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "classes": [
+    "stop",
+    "forward",
+    "left",
+    "right",
+    "back",
+    "other"
+  ],
+  "onnx": "gesture_mobilenetv3.onnx"
+}

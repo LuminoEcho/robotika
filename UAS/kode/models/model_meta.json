@@ -1,0 +1,51 @@
+{
+  "architecture": "mobilenet_v3_large",
+  "onnx": "gesture_mobilenetv3.onnx",
+  "mlp_onnx": null,
+  "fusion_alpha": 0.0,
+  "input_size": 320,
+  "palm_scale_k": 2.6,
+  "mirror_frame": true,
+  "handedness_inverted": null,
+  "dataset": {
+    "source": "cj-mills/hagrid-sample-120k-384p",
+    "license": "CC BY-SA 4.0",
+    "citation": "Kapitanov et al., HaGRID - HAnd Gesture Recognition Image Dataset, WACV 2024"
+  },
+  "class_names": [
+    "stop",
+    "forward",
+    "left",
+    "right",
+    "back",
+    "other"
+  ],
+  "cmd_bytes": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "0"
+  ],
+  "enter_conf": 0.8,
+  "hold_conf": 0.65,
+  "stop_conf": 0.7,
+  "n_enter": 5,
+  "n_stop": 2,
+  "n_no_hand": 3,
+  "reverse_deadtime_s": 0.15,
+  "heartbeat_s": 0.1,
+  "baud": 115200,
+  "port": "COM11",
+  "metrics": {
+    "val_macro_f1_5cls": 0.9971,
+    "worst_class_recall": 0.9872,
+    "other_false_drive_per_frame": 0.0102,
+    "crops": {
+      "train": 7120,
+      "val": 1321,
+      "test": 1342
+    }
+  }
+}
